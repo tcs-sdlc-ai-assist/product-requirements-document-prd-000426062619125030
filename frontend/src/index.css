@@ -1,0 +1,284 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ──────────────────────────────────────────────
+   Design-Modern Tokens — CSS Custom Properties
+   All color values as space-separated RGB channels
+   for Tailwind alpha-value compatibility.
+   ────────────────────────────────────────────── */
+
+@layer base {
+  :root {
+    /* ── Semantic role tokens (light) ── */
+    --color-background: 250 250 252;
+    --color-surface: 255 255 255;
+    --color-surface-raised: 248 249 252;
+    --color-foreground: 15 23 42;
+    --color-foreground-muted: 100 116 139;
+    --color-border: 226 232 240;
+    --color-ring: 99 102 241;
+
+    /* ── Primary scale (indigo) ── */
+    --color-primary-50: 238 242 255;
+    --color-primary-100: 224 231 255;
+    --color-primary-200: 199 210 254;
+    --color-primary-300: 165 180 252;
+    --color-primary-400: 129 140 248;
+    --color-primary-500: 99 102 241;
+    --color-primary-600: 79 70 229;
+    --color-primary-700: 67 56 202;
+    --color-primary-800: 55 48 163;
+    --color-primary-900: 49 46 129;
+    --color-primary-950: 30 27 75;
+
+    /* ── Secondary scale (violet) ── */
+    --color-secondary-50: 245 243 255;
+    --color-secondary-100: 237 233 254;
+    --color-secondary-200: 221 214 254;
+    --color-secondary-300: 196 181 253;
+    --color-secondary-400: 167 139 250;
+    --color-secondary-500: 139 92 246;
+    --color-secondary-600: 124 58 237;
+    --color-secondary-700: 109 40 217;
+    --color-secondary-800: 91 33 182;
+    --color-secondary-900: 76 29 149;
+    --color-secondary-950: 46 16 101;
+
+    /* ── Neutral scale (slate) ── */
+    --color-neutral-50: 248 250 252;
+    --color-neutral-100: 241 245 249;
+    --color-neutral-200: 226 232 240;
+    --color-neutral-300: 203 213 225;
+    --color-neutral-400: 148 163 184;
+    --color-neutral-500: 100 116 139;
+    --color-neutral-600: 71 85 105;
+    --color-neutral-700: 51 65 85;
+    --color-neutral-800: 30 41 59;
+    --color-neutral-900: 15 23 42;
+    --color-neutral-950: 2 6 23;
+
+    /* ── Status colors ── */
+    --color-success-light: 220 252 231;
+    --color-success: 34 197 94;
+    --color-success-foreground: 21 128 61;
+
+    --color-warning-light: 254 249 195;
+    --color-warning: 234 179 8;
+    --color-warning-foreground: 161 98 7;
+
+    --color-error-light: 254 226 226;
+    --color-error: 239 68 68;
+    --color-error-foreground: 185 28 28;
+
+    --color-info-light: 219 234 254;
+    --color-info: 59 130 246;
+    --color-info-foreground: 29 78 216;
+  }
+
+  .dark {
+    /* ── Semantic role tokens (dark) ── */
+    --color-background: 15 17 28;
+    --color-surface: 22 27 45;
+    --color-surface-raised: 30 35 58;
+    --color-foreground: 241 245 249;
+    --color-foreground-muted: 148 163 184;
+    --color-border: 51 65 85;
+    --color-ring: 129 140 248;
+
+    /* ── Primary scale (indigo — dark-adjusted) ── */
+    --color-primary-50: 30 27 75;
+    --color-primary-100: 49 46 129;
+    --color-primary-200: 55 48 163;
+    --color-primary-300: 67 56 202;
+    --color-primary-400: 99 102 241;
+    --color-primary-500: 129 140 248;
+    --color-primary-600: 165 180 252;
+    --color-primary-700: 199 210 254;
+    --color-primary-800: 224 231 255;
+    --color-primary-900: 238 242 255;
+    --color-primary-950: 245 247 255;
+
+    /* ── Secondary scale (violet — dark-adjusted) ── */
+    --color-secondary-50: 46 16 101;
+    --color-secondary-100: 76 29 149;
+    --color-secondary-200: 91 33 182;
+    --color-secondary-300: 109 40 217;
+    --color-secondary-400: 139 92 246;
+    --color-secondary-500: 167 139 250;
+    --color-secondary-600: 196 181 253;
+    --color-secondary-700: 221 214 254;
+    --color-secondary-800: 237 233 254;
+    --color-secondary-900: 245 243 255;
+    --color-secondary-950: 250 248 255;
+
+    /* ── Neutral scale (slate — dark-adjusted) ── */
+    --color-neutral-50: 2 6 23;
+    --color-neutral-100: 15 23 42;
+    --color-neutral-200: 30 41 59;
+    --color-neutral-300: 51 65 85;
+    --color-neutral-400: 71 85 105;
+    --color-neutral-500: 100 116 139;
+    --color-neutral-600: 148 163 184;
+    --color-neutral-700: 203 213 225;
+    --color-neutral-800: 226 232 240;
+    --color-neutral-900: 241 245 249;
+    --color-neutral-950: 248 250 252;
+
+    /* ── Status colors (dark) ── */
+    --color-success-light: 20 83 45;
+    --color-success: 74 222 128;
+    --color-success-foreground: 187 247 208;
+
+    --color-warning-light: 113 63 18;
+    --color-warning: 250 204 21;
+    --color-warning-foreground: 254 240 138;
+
+    --color-error-light: 127 29 29;
+    --color-error: 248 113 113;
+    --color-error-foreground: 254 202 202;
+
+    --color-info-light: 30 58 138;
+    --color-info: 96 165 250;
+    --color-info-foreground: 191 219 254;
+  }
+
+  /* ── Typography & base resets ── */
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    line-height: 1.6;
+  }
+
+  h1 {
+    @apply text-4xl font-extrabold tracking-tight;
+    line-height: 1.1;
+  }
+
+  h2 {
+    @apply text-3xl font-bold tracking-tight;
+    line-height: 1.2;
+  }
+
+  h3 {
+    @apply text-2xl font-semibold;
+    line-height: 1.3;
+  }
+
+  h4 {
+    @apply text-xl font-semibold;
+    line-height: 1.4;
+  }
+
+  /* ── Focus ring styles for form controls ── */
+  input,
+  select,
+  textarea {
+    @apply rounded-lg border border-border bg-surface px-3 py-2 text-foreground transition-shadow duration-200;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    @apply outline-none ring-2 ring-ring/50 border-ring;
+  }
+
+  /* ── Selection highlight ── */
+  ::selection {
+    background: rgb(var(--color-primary-500) / 0.25);
+    color: rgb(var(--color-foreground));
+  }
+}
+
+/* ──────────────────────────────────────────────
+   Component layer — reusable base styles
+   ────────────────────────────────────────────── */
+
+@layer components {
+  /* ── Buttons ── */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5
+           bg-gradient-to-br from-primary-600 to-secondary-500
+           text-white font-semibold
+           shadow-medium
+           transition-all duration-200 ease-out
+           hover:shadow-hard hover:-translate-y-0.5
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background
+           disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5
+           bg-surface-raised/80 backdrop-blur
+           border border-border
+           text-foreground font-semibold
+           transition-all duration-200 ease-out
+           hover:bg-surface-raised
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background
+           disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5
+           text-foreground font-semibold
+           transition-all duration-200 ease-out
+           hover:bg-surface-raised
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background
+           disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5
+           bg-error text-white font-semibold
+           shadow-medium
+           transition-all duration-200 ease-out
+           hover:shadow-hard hover:-translate-y-0.5
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-error focus-visible:ring-offset-2 focus-visible:ring-offset-background
+           disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  /* ── Card ── */
+  .card {
+    @apply rounded-xl bg-surface border border-border shadow-soft
+           transition-all duration-200 ease-out
+           hover:shadow-medium hover:-translate-y-0.5;
+  }
+
+  /* ── Alerts ── */
+  .alert-success {
+    @apply rounded-lg border border-success/30 bg-success-light px-4 py-3 text-success-foreground;
+  }
+
+  .alert-warning {
+    @apply rounded-lg border border-warning/30 bg-warning-light px-4 py-3 text-warning-foreground;
+  }
+
+  .alert-error {
+    @apply rounded-lg border border-error/30 bg-error-light px-4 py-3 text-error-foreground;
+  }
+
+  .alert-info {
+    @apply rounded-lg border border-info/30 bg-info-light px-4 py-3 text-info-foreground;
+  }
+}
+
+/* ──────────────────────────────────────────────
+   Reduced motion — collapse transitions
+   ────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
